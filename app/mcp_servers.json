@@ -1,13 +1,8 @@
 {
-  "mcpServers": {
-    "glossary": {
-      "command": "uv",
-      "args": [
-        "run",
-        "python",
-        "-m",
-        "app.mcp_server"
-      ]
-    }
-  }
+"mcpServers": {
+"glossary": { … },
+"fetch": { … },
+"aws": {"url": "https://knowledge-mcp.global.api.aws"}
 }
+}
+
